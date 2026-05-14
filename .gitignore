@@ -1,0 +1,80 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Log files
+*.log
+
+# Android Studio
+.idea/
+*.iml
+.gradle/
+
+# Kotlin/Java metadata
+*.class
+*.jar
+*.war
+*.ear
+
+# Android
+captures/
+.output.json
+
+# IntelliJ
+*.ipr
+*.iws
+*.iml
+/.idea
+
+# Android generated files
+app/build/
+app/.cxx/
+
+# Crashlytics
+crashlytics-build.properties
+
+# Signing files
+*.jks
+
+# Generated Gradle files
+.gradle/
+build/
+
+# Kotlin Daemon
+kotlin-daemon*
+
+# Cache
+.cxx/
+
+# NDK
+obj/
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Firebase
+google-services.json
+
+# Android Studio Captures
+captures/
+
+# JetBrains
+out/
+
+# Temporary files
+*.tmp
+*.temp
+
+# NDK build
+.externalNativeBuild/
+
+# IDE specific
+.vscode/
+
+# Android Studio profiling
+*.hprof

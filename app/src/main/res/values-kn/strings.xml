@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಗ್ರಾಮ ಯಾತ್ರಿ</string>
+    <string name="tab_route">ಮಾರ್ಗ</string>
+    <string name="tab_ping">ಪಿಂಗ್</string>
+    <string name="tab_feed">ಫೀಡ್</string>
+    <string name="tab_alerts">ಎಚ್ಚರಿಕೆಗಳು</string>
+    
+    <!-- Route List Screen -->
+    <string name="live_tracking">ಲೈವ್ ಟ್ರ್ಯಾಕಿಂಗ್</string>
+    <string name="app_subtitle">ಗ್ರಾಮೀಣ ಬಸ್ ಟ್ರ್ಯಾಕರ್</string>
+    <string name="choose_route">ನಿಮ್ಮ ಮಾರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    
+    <!-- Route Detail Screen -->
+    <string name="min_away">ನಿಮಿಷ ದೂರ</string>
+    <string name="route_stops">ಮಾರ್ಗದ ನಿಲ್ದಾಣಗಳು</string>
+    <string name="report_bus_location">ಬಸ್ ಸ್ಥಳವನ್ನು ವರದಿ ಮಾಡಿ</string>
+    <string name="bus_here">ಬಸ್ ಇಲ್ಲಿದೆ</string>
+    
+    <!-- Ping Screen -->
+    <string name="wheres_the_bus">ಬಸ್ ಎಲ್ಲಿದೆ?</string>
+    <string name="report_location_help">ಇತರರಿಗೆ ಸಹಾಯ ಮಾಡಲು ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ವರದಿ ಮಾಡಿ</string>
+    <string name="select_route">1  ಮಾರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="your_current_stop">2  ನಿಮ್ಮ ಪ್ರಸ್ತುತ ನಿಲ್ದಾಣ</string>
+    <string name="what_did_you_see">3  ನೀವು ಏನು ನೋಡಿದ್ದೀರಿ?</string>
+    <string name="your_name">4  ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="additional_info">5  ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ (ಐಚ್ಛಿಕ)</string>
+    <string name="additional_info_hint">ಟ್ರಾಫಿಕ್, ಕಸ್ಟಮ್ ಸಂದೇಶ, ಇತ್ಯಾದಿ.</string>
+    <string name="submit_update">ನವೀಕರಣವನ್ನು ಸಲ್ಲಿಸಿ</string>
+    
+    <!-- Ping Options -->
+    <string name="opt_on_bus">ನಾನು ಬಸ್‌ನಲ್ಲಿದ್ದೇನೆ</string>
+    <string name="opt_saw_bus">ನಾನು ಬಸ್ ಹೋಗುವುದನ್ನು ನೋಡಿದೆ</string>
+    <string name="opt_waiting">ಬಸ್ ನಿಲ್ದಾಣದಲ್ಲಿ ಕಾಯುತ್ತಿದೆ</string>
+    <string name="opt_delayed">ಬಸ್ ತಡವಾಗಿದೆ</string>
+    <string name="opt_cancelled">ಬಸ್ ರದ್ದುಗೊಂಡಿದೆ</string>
+    <string name="opt_morning_cancelled">ಬೆಳಗಿನ ಬಸ್ ರದ್ದುಗೊಂಡಿದೆ</string>
+    <string name="opt_timing_updated">ಸಮಯ ನವೀಕರಿಸಲಾಗಿದೆ</string>
+    
+    <!-- Community Feed Screen -->
+    <string name="community">ಸಮುದಾಯ</string>
+    <string name="live_reports">ಲೈವ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    
+    <!-- Alerts Screen -->
+    <string name="live_alerts">ಲೈವ್ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="community_reports">ಸಮುದಾಯ ವರದಿಗಳು</string>
+    <string name="tap_ping_tab">ನಿಮ್ಮ ನವೀಕರಣವನ್ನು ಸೇರಿಸಲು ಪಿಂಗ್ ಟ್ಯಾಬ್ ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="clear_all_alerts">ಎಲ್ಲವನ್ನೂ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="no_alerts_yet">ಇನ್ನೂ ಯಾವುದೇ ಎಚ್ಚರಿಕೆಗಳಿಲ್ಲ</string>
+    <string name="morning_bus_cancelled">ಇಂದು ಬೆಳಗಿನ ಬಸ್ ರದ್ದಾಗಿದೆ</string>
+    <string name="user_reported">ಬಳಕೆದಾರರ ವರದಿ</string>
+    
+</resources>

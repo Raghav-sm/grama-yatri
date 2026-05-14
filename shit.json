@@ -1,0 +1,80 @@
+{
+    "routes": {
+        "route_001": {
+            "name": "Dharwad - Hubli Express",
+            "stops": {
+                "stop_001": {
+                    "name": "Dharwad Bus Stand",
+                    "order": 0,
+                    "scheduled_departure": "07:00 AM",
+                    "avg_travel_time_to_next": 15
+                },
+                "stop_002": {
+                    "name": "SDM College",
+                    "order": 1,
+                    "scheduled_departure": "07:15 AM",
+                    "avg_travel_time_to_next": 20
+                },
+                "stop_003": {
+                    "name": "Unkal Cross",
+                    "order": 2,
+                    "scheduled_departure": "07:35 AM",
+                    "avg_travel_time_to_next": 10
+                },
+                "stop_004": {
+                    "name": "Hubli KSRTC Stand",
+                    "order": 3,
+                    "scheduled_departure": "07:45 AM",
+                    "avg_travel_time_to_next": 0
+                }
+            }
+        },
+        "route_002": {
+            "name": "Gadag - Haveri Passenger",
+            "stops": {
+                "stop_001": {
+                    "name": "Gadag Bus Stand",
+                    "order": 0,
+                    "scheduled_departure": "08:00 AM",
+                    "avg_travel_time_to_next": 25
+                },
+                "stop_002": {
+                    "name": "Shirahatti",
+                    "order": 1,
+                    "scheduled_departure": "08:25 AM",
+                    "avg_travel_time_to_next": 20
+                },
+                "stop_003": {
+                    "name": "Haveri",
+                    "order": 2,
+                    "scheduled_departure": "08:45 AM",
+                    "avg_travel_time_to_next": 0
+                }
+            }
+        },
+        "route_003": {
+            "name": "Majestic - Electronic City Express",
+            "stops": {
+                "stop_001": {
+                    "name": "KBS Majestic",
+                    "order": 0,
+                    "scheduled_departure": "09:00 AM",
+                    "avg_travel_time_to_next": 25
+                },
+                "stop_002": {
+                    "name": "Silk Board",
+                    "order": 1,
+                    "scheduled_departure": "09:25 AM",
+                    "avg_travel_time_to_next": 30
+                },
+                "stop_003": {
+                    "name": "Electronic City Phase 1",
+                    "order": 2,
+                    "scheduled_departure": "09:55 AM",
+                    "avg_travel_time_to_next": 0
+                }
+            }
+        }
+    },
+    "live_pings": {}
+}

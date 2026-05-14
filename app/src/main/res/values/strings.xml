@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama Yatri</string>
+    <string name="tab_route">Route</string>
+    <string name="tab_ping">Ping</string>
+    <string name="tab_feed">Feed</string>
+    <string name="tab_alerts">Alerts</string>
+    
+    <!-- Route List Screen -->
+    <string name="live_tracking">LIVE TRACKING</string>
+    <string name="app_subtitle">Crowdsourced rural bus tracker</string>
+    <string name="choose_route">CHOOSE YOUR ROUTE</string>
+    
+    <!-- Route Detail Screen -->
+    <string name="min_away">MIN AWAY</string>
+    <string name="route_stops">ROUTE STOPS</string>
+    <string name="report_bus_location">Report Bus Location</string>
+    <string name="bus_here">BUS HERE</string>
+    
+    <!-- Ping Screen -->
+    <string name="wheres_the_bus">Where\'s the bus?</string>
+    <string name="report_location_help">Report your location to help others</string>
+    <string name="select_route">1  SELECT ROUTE</string>
+    <string name="your_current_stop">2  YOUR CURRENT STOP</string>
+    <string name="what_did_you_see">3  WHAT DID YOU SEE?</string>
+    <string name="your_name">4  YOUR NAME</string>
+    <string name="additional_info">5  ADDITIONAL INFO (Optional)</string>
+    <string name="additional_info_hint">Traffic, custom message, etc.</string>
+    <string name="submit_update">Submit Update</string>
+    
+    <!-- Report Bus Bottom Sheet (used in Ping Screen) -->
+    <string name="report_bus_title">Report Bus</string>
+    <string name="your_name_label">Your Name</string>
+    <string name="name_placeholder">e.g. John Doe</string>
+    <string name="select_stop_label">Select current stop</string>
+    <string name="submit_ping">Submit Ping</string>
+
+    <!-- Ping Options -->
+    <string name="opt_on_bus">I\'m on the bus</string>
+    <string name="opt_saw_bus">I saw the bus pass</string>
+    <string name="opt_waiting">Bus is waiting at stop</string>
+    <string name="opt_delayed">Bus is delayed/late</string>
+    <string name="opt_cancelled">Bus is cancelled</string>
+    <string name="opt_morning_cancelled">Morning bus is cancelled</string>
+    <string name="opt_timing_updated">Timing updated</string>
+    
+    <!-- Community Feed Screen -->
+    <string name="community">COMMUNITY</string>
+    <string name="live_reports">Live Dashboard</string>
+    
+    <!-- Alerts Screen -->
+    <string name="live_alerts">LIVE ALERTS</string>
+    <string name="community_reports">Community Reports</string>
+    <string name="tap_ping_tab">Tap Ping tab to add your update</string>
+    <string name="clear_all_alerts">Clear All</string>
+    <string name="no_alerts_yet">No alerts yet</string>
+    <string name="morning_bus_cancelled">The morning bus is canceled today</string>
+    <string name="user_reported">User-reported</string>
+    
+</resources>

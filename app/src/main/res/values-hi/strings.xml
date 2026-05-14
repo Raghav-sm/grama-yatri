@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ग्राम यात्री</string>
+    <string name="tagline">ग्रामीण बस की जन-सूचना</string>
+    <string name="select_route">अपना मार्ग चुनें</string>
+    <string name="live_updates_label">लाइव जन-अपडेट</string>
+    <string name="i_am_on_bus">मैं बस में हूँ</string>
+    <string name="report_bus_title">बस की जानकारी दें</string>
+    <string name="your_name_label">आपका नाम</string>
+    <string name="name_placeholder">जैसे: राजन कु.</string>
+    <string name="select_stop_label">वर्तमान स्टॉप चुनें</string>
+    <string name="submit_ping">लाइव अपडेट भेजें</string>
+    <string name="reported_by">📡 %1$s द्वारा सूचित</string>
+    <string name="bus_at_stop_banner">🚌 बस अभी %1$s पर है</string>
+    <string name="back">वापस</string>
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="no_live_data">अभी कोई लाइव डेटा नहीं। पहले बताएं!</string>
+</resources>
